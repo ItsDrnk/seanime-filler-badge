@@ -1,8 +1,8 @@
 {
   "id": "filler-badge",
   "name": "Filler Badge + Canon Tab",
-  "version": "1.0.0",
-  "manifestURI": "",
+  "version": "1.0.1",
+  "manifestURI": "https://raw.githubusercontent.com/ItsDrnk/seanime-filler-badge/main/filler-badge.json",
   "language": "typescript",
   "type": "plugin",
   "description": "Marks filler episodes with [FILLER], tints filler and watched episode cards, and adds Canon Only / Fillers filters to the episode list. Uses Seanime's built-in filler data (animefillerlist.com).",
