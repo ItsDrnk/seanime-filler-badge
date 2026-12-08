@@ -54,18 +54,3 @@ Two constants near the top of the UI block in `filler-badge.ts`:
   `server.port` in Seanime's `config.toml`, update this to match, otherwise the
   automatic filler fetch silently does nothing (badges still appear for anime
   that already have filler data cached).
-
-## Updating
-
-1. Edit `filler-badge.ts`
-2. Bump `version` in `filler-badge.json`
-3. Commit and push
-
-Users reinstall from the manifest URL to pick up the new version.
-
-## Notes
-
-- Seanime's extension ID must be unique; this plugin uses `filler-badge`, and
-  the manifest filename matches it (`filler-badge.json`).
-- The plugin talks only to your local Seanime instance. It sends no data
-  anywhere else.
